@@ -1,0 +1,516 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.page-title--desktop {
+  display: none;
+}
+
+.page-subtitle {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.section-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.section-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.section-row .section-title {
+  margin-bottom: 0;
+}
+
+.section-count {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Home Header */
+.home-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.home-header__right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.mobile-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mobile-brand-pill__badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+/* Featured Card */
+.featured-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.featured-card__top {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.featured-card__cover-wrap {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.featured-card__cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-card__meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.featured-card__badges {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.35rem;
+}
+
+.featured-card__year {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.featured-card__title {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.featured-card__title:hover {
+  color: var(--accent-hover);
+}
+
+.featured-card__artist {
+  margin: 0.2rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.featured-card__desc {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.featured-card__desc--desktop,
+.featured-card__action--desktop {
+  display: none;
+}
+
+.featured-card__btn-mobile {
+  width: 100%;
+}
+
+/* Genre Strip */
+.genre-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+/* Cards Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 0.75rem;
+}
+
+/* Search Page */
+.search-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.search-toolbar__pills {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.2rem;
+}
+
+.rows-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+/* Library Page */
+.library-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.library-header__titles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.library-header__cta {
+  display: none;
+}
+
+.library-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.library-layout__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.segmented-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0.3rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.segmented-tabs__btn {
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  padding: 0.55rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.segmented-tabs__btn--active {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.library-fab {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(var(--mobile-nav-height) + 0.75rem);
+  z-index: 30;
+  box-shadow: 0 8px 24px rgba(124, 77, 255, 0.4);
+}
+
+/* Song Detail Page */
+.detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.detail-topbar__left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.detail-topbar__crumb {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.detail-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.55rem;
+}
+
+.detail-hero__cover {
+  width: 210px;
+  height: 210px;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+
+.detail-hero__title {
+  margin: 0;
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.detail-hero__artist {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.detail-hero__meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.detail-hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  margin-top: 0.65rem;
+}
+
+.detail-hero__play {
+  flex: 1;
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.detail-about__text {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.tracklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.track-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.track-row:hover {
+  background-color: var(--bg-elevated);
+}
+
+.track-row--active {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.track-row__num {
+  width: 24px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.track-row--active .track-row__num {
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+
+.track-row__title {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.track-row__duration {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.state-message {
+  padding: 1.75rem 1rem;
+  text-align: center;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.not-found {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.not-found__code {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.not-found__title {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.not-found__text {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+@media (min-width: 768px) {
+  .page-title {
+    font-size: 1.9rem;
+  }
+
+  .page-title--desktop {
+    display: block;
+  }
+
+  .page-title--mobile,
+  .status-badge--mobile,
+  .mobile-brand-pill {
+    display: none;
+  }
+
+  .featured-card {
+    padding: 1.35rem;
+  }
+
+  .featured-card__top {
+    gap: 1.4rem;
+  }
+
+  .featured-card__cover-wrap {
+    width: 150px;
+    height: 150px;
+  }
+
+  .featured-card__desc--mobile,
+  .featured-card__action--mobile {
+    display: none;
+  }
+
+  .featured-card__desc--desktop,
+  .featured-card__action--desktop {
+    display: block;
+    margin-top: 0.6rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .search-toolbar {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .search-toolbar__input {
+    flex: 1;
+  }
+
+  .library-header__titles {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.85rem;
+  }
+
+  .library-header__cta {
+    display: inline-flex;
+  }
+
+  .library-layout {
+    grid-template-columns: minmax(0, 1.45fr) minmax(290px, 0.9fr);
+    align-items: start;
+  }
+
+  .library-fab {
+    bottom: 1.5rem;
+    right: 2rem;
+  }
+
+  .detail-layout {
+    grid-template-columns: 320px minmax(0, 1fr);
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .detail-hero {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.4rem;
+  }
+
+  .detail-hero__cover {
+    width: 240px;
+    height: 240px;
+  }
+}
